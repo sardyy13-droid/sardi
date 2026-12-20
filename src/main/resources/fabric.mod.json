@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "axemace",
+  "version": "${version}",
+  "name": "Axe Mace Combo",
+  "description": "Press a key: hit with an axe, swap to a mace, hit again.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.axemace.AxeMaceClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
